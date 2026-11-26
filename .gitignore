@@ -1,0 +1,16 @@
+# Python virtual environment
+venv/
+env/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / Cache files
+.cache/
+*.pt
+*.bin
+
+# OS files
+.DS_Store
+Thumbs.db
